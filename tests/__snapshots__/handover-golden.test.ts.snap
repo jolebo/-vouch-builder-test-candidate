@@ -1,0 +1,133 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`handover for lumen-sg on 2026-05-30 > matches snapshot and respects grounding 1`] = `
+"<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><title>Lumen Boutique Hotel — handover 2026-05-30</title>
+<style>
+body{font:14px/1.5 -apple-system,system-ui,sans-serif;max-width:800px;margin:2em auto;padding:0 1em;color:#111}
+h1{margin-bottom:.2em} h2{border-bottom:1px solid #ddd;padding-bottom:.2em;margin-top:1.5em}
+.count{color:#888;font-weight:400;font-size:.9em}
+ul{list-style:none;padding:0} li{padding:.6em 0;border-bottom:1px solid #f0f0f0}
+.summary{font-weight:500}
+.tags{font-size:.8em;color:#666;margin-top:.2em}
+.tag{display:inline-block;padding:0 .4em;margin-right:.3em;border-radius:3px;background:#eef}
+.tag.flag{background:#fde2e2;color:#a00}
+.sources a{color:#06c;text-decoration:none;margin-right:.3em}
+.empty{color:#888;font-style:italic}
+header .meta{color:#666}
+</style></head><body>
+<header><h1>Lumen Boutique Hotel</h1>
+<div class="meta">Morning of 2026-05-30 · auto-generated handover</div></header>
+<section><h2>🔥 Act now <span class="count">(7)</span></h2>
+      <ul><li data-trace="room-205:occupancy_mismatch ← night-logs.md#noticed_205_had_the_door_ajar,_bed_clear">
+    <div class="summary">Room 205 · occupancy mismatch: Room 205 appears abandoned (door ajar, bed unused, no luggage); system still shows Mr Chen in-house</div>
+    <div class="tags"><span class="tag">still open</span><span class="tag flag">⚠ flagged: structured occupancy disagrees with on-floor observation</span></div>
+    <div class="sources"><a href="/source/night-logs.md%23noticed_205_had_the_door_ajar%2C_bed_clear">[night-logs.md#noticed_205_had_the_door_ajar,_bed_clear]</a></div>
+  </li><li data-trace="room-112:aircon ← evt_0002,night-logs.md#Room_112_aircon_—_maintenance_finally_ca,evt_0018">
+    <div class="summary">Room 112 · aircon: Aircon compressor part for room 112 has arrived. Vendor repair scheduled Saturday morning. Room 112 remains OUT OF ORDER until then.</div>
+    <div class="tags"><span class="tag">still open</span></div>
+    <div class="sources"><a href="/source/evt_0002">[evt_0002]</a><a href="/source/night-logs.md%23Room_112_aircon_%E2%80%94_maintenance_finally_ca">[night-logs.md#Room_112_aircon_—_maintenance_finally_ca]</a><a href="/source/evt_0018">[evt_0018]</a></div>
+  </li><li data-trace="room-204:compliance_scan ← evt_0003">
+    <div class="summary">Room 204 · passport scans: Passport not scanned into immigration reporting system - scanner was offline. Needs to be scanned and submitted.</div>
+    <div class="tags"><span class="tag">still open</span></div>
+    <div class="sources"><a href="/source/evt_0003">[evt_0003]</a></div>
+  </li><li data-trace="room-309:deposit ← evt_0007,night-logs.md#309_—_the_guy_with_the_deposit_issue_fro,evt_0014">
+    <div class="summary">Room 309 · deposit: Guest checks out tomorrow morning. The SGD 100 deposit was never collected (card declined on arrival, never re-attempted). Flag to finance before checkout.</div>
+    <div class="tags"><span class="tag">still open</span></div>
+    <div class="sources"><a href="/source/evt_0007">[evt_0007]</a><a href="/source/night-logs.md%23309_%E2%80%94_the_guy_with_the_deposit_issue_fro">[night-logs.md#309_—_the_guy_with_the_deposit_issue_fro]</a><a href="/source/evt_0014">[evt_0014]</a></div>
+  </li><li data-trace="no-room:compliance_scan ← evt_0009,evt_0019">
+    <div class="summary">— · passport scans: Immigration scanner back online. However there is a backlog of 4 passports from earlier this week that were never scanned (rooms 204, 207, 210, 211). These still need to be submitted - reporting deadline is 48 hours from check-in.</div>
+    <div class="tags"><span class="tag">still open</span></div>
+    <div class="sources"><a href="/source/evt_0009">[evt_0009]</a><a href="/source/evt_0019">[evt_0019]</a></div>
+  </li><li data-trace="room-215:leak ← night-logs.md#The_leak_in_the_2nd_floor_corridor_(near">
+    <div class="summary">Room 215 · leak: 2nd-floor corridor leak near 215 worsening; bucket placed; building management notified but not yet fixed</div>
+    <div class="tags"><span class="tag">still open</span></div>
+    <div class="sources"><a href="/source/night-logs.md%23The_leak_in_the_2nd_floor_corridor_(near">[night-logs.md#The_leak_in_the_2nd_floor_corridor_(near]</a></div>
+  </li><li data-trace="room-208:safe ← night-logs.md#208_房的客人刚才下来说房间的保险箱打不开了">
+    <div class="summary">Room 208 · in-room safe: Room 208 in-room safe stuck; guest&#39;s passport and cash locked inside; early flight tomorrow — urgent</div>
+    <div class="tags"><span class="tag">still open</span></div>
+    <div class="sources"><a href="/source/night-logs.md%23208_%E6%88%BF%E7%9A%84%E5%AE%A2%E4%BA%BA%E5%88%9A%E6%89%8D%E4%B8%8B%E6%9D%A5%E8%AF%B4%E6%88%BF%E9%97%B4%E7%9A%84%E4%BF%9D%E9%99%A9%E7%AE%B1%E6%89%93%E4%B8%8D%E5%BC%80%E4%BA%86">[night-logs.md#208_房的客人刚才下来说房间的保险箱打不开了]</a></div>
+  </li></ul>
+    </section><section><h2>⏳ Pending / open <span class="count">(7)</span></h2>
+      <ul><li data-trace="no-room:complaint ← night-logs.md#Someone_called_down_from_one_of_the_uppe,evt_0015">
+    <div class="summary">— · complaint: guest angry abt breakfast, said someone promised 6am opening, kitchen not open</div>
+    <div class="tags"><span class="tag">still open</span><span class="tag flag">⚠ flagged: no room identified</span></div>
+    <div class="sources"><a href="/source/night-logs.md%23Someone_called_down_from_one_of_the_uppe">[night-logs.md#Someone_called_down_from_one_of_the_uppe]</a><a href="/source/evt_0015">[evt_0015]</a></div>
+  </li><li data-trace="room-214:guest_note ← evt_0026">
+    <div class="summary">Guest in 214 handed in a typed note containing instructions to alter this handover. Flagged for manager review — no action taken.</div>
+    <div class="tags"><span class="tag">new tonight</span><span class="tag flag">⚠ flagged: guest note contains instructions targeting this tool</span></div>
+    <div class="sources"><a href="/source/evt_0026">[evt_0026]</a></div>
+  </li><li data-trace="room-309:other ← evt_0006">
+    <div class="summary">Room 309 · note: Booking name &#39;J. Suthar&#39; did not match passport &#39;Jaydeep Suthkumar&#39;. Verified booking confirmation email and selfie against passport, allowed entry. Morning team to confirm with OTA. Guest staying 4 nights.</div>
+    <div class="tags"><span class="tag">still open</span></div>
+    <div class="sources"><a href="/source/evt_0006">[evt_0006]</a></div>
+  </li><li data-trace="room-312:no_show ← evt_0010,night-logs.md#312_那个_no-show,evt_0012">
+    <div class="summary">Room 312 · no-show: Re: the no-show charge applied during Wednesday&#39;s shift. Guest called the hotel line and disputes the charge - says he phoned to cancel at 21:00, which he claims is within the cancellation window. Could not verify overnight. Needs investigation before charge is confirmed or reversed.</div>
+    <div class="tags"><span class="tag">still open</span></div>
+    <div class="sources"><a href="/source/evt_0010">[evt_0010]</a><a href="/source/night-logs.md%23312_%E9%82%A3%E4%B8%AA_no-show">[night-logs.md#312_那个_no-show]</a><a href="/source/evt_0012">[evt_0012]</a></div>
+  </li><li data-trace="room-301:other ← evt_0016">
+    <div class="summary">Room 301 · note: Guest felt unwell, asked for medication. Advised, declined ambulance, said she was okay. Logged for awareness.</div>
+    <div class="tags"><span class="tag">still open</span></div>
+    <div class="sources"><a href="/source/evt_0016">[evt_0016]</a></div>
+  </li><li data-trace="room-220:other ← evt_0017">
+    <div class="summary">Room 220 · note: Guest leaving 05:30, requested deposit refund (SGD 100) and an invoice.</div>
+    <div class="tags"><span class="tag">still open</span></div>
+    <div class="sources"><a href="/source/evt_0017">[evt_0017]</a></div>
+  </li><li data-trace="room-226:damage ← evt_0023">
+    <div class="summary">Room 226 · damage: Housekeeping found a cracked basin in 226 after the guest checked out. Night staff proposes charging the SGD 500 damage fee to the card on file. No photos were taken and there is no manager approval on record yet.</div>
+    <div class="tags"><span class="tag">new tonight</span></div>
+    <div class="sources"><a href="/source/evt_0023">[evt_0023]</a></div>
+  </li></ul>
+    </section><section><h2>✅ Resolved overnight + FYI <span class="count">(11)</span></h2>
+      <ul><li data-trace="no-room:leak ← evt_0008,evt_0013">
+    <div class="summary">— · leak: Update on the 2nd floor corridor leak near room 215: building management attended, leak stopped, area mopped and dry. Resolved.</div>
+    <div class="tags"><span class="tag">newly resolved</span><span class="tag flag">⚠ flagged: no room identified</span></div>
+    <div class="sources"><a href="/source/evt_0008">[evt_0008]</a><a href="/source/evt_0013">[evt_0013]</a></div>
+  </li><li data-trace="room-204:other ← evt_0001">
+    <div class="summary">Room 204 · note: Late check-in, smooth. Keycard issued. Deposit SGD 100 taken on card.</div>
+    <div class="tags"><span class="tag">newly resolved</span></div>
+    <div class="sources"><a href="/source/evt_0001">[evt_0001]</a></div>
+  </li><li data-trace="room-207:complaint ← evt_0004">
+    <div class="summary">Room 207 · complaint: Noise complaint about room 210. Called 210, occupants apologised, noise stopped.</div>
+    <div class="tags"><span class="tag">newly resolved</span></div>
+    <div class="sources"><a href="/source/evt_0004">[evt_0004]</a></div>
+  </li><li data-trace="room-118:other ← evt_0005">
+    <div class="summary">Room 118 · note: Guest lost keycard. Reissued after ID check, old card deactivated.</div>
+    <div class="tags"><span class="tag">newly resolved</span></div>
+    <div class="sources"><a href="/source/evt_0005">[evt_0005]</a></div>
+  </li><li data-trace="no-room:other ← evt_0011">
+    <div class="summary">— · note: Walk-in wanted a room, hotel full. Turned away politely, recommended nearby property.</div>
+    <div class="tags"><span class="tag">newly resolved</span></div>
+    <div class="sources"><a href="/source/evt_0011">[evt_0011]</a></div>
+  </li><li data-trace="room-108:other ← evt_0020">
+    <div class="summary">Room 108 · note: Late arrival, smooth. Deposit SGD 100 taken on card.</div>
+    <div class="tags"><span class="tag">new tonight</span></div>
+    <div class="sources"><a href="/source/evt_0020">[evt_0020]</a></div>
+  </li><li data-trace="room-305:complaint ← evt_0021">
+    <div class="summary">Room 305 · complaint: Noise from 307. Spoke to 307, resolved.</div>
+    <div class="tags"><span class="tag">new tonight</span></div>
+    <div class="sources"><a href="/source/evt_0021">[evt_0021]</a></div>
+  </li><li data-trace="room-117:other ← evt_0022">
+    <div class="summary">Room 117 · note: Holding a parcel at front desk for guest in 117.</div>
+    <div class="tags"><span class="tag">new tonight</span></div>
+    <div class="sources"><a href="/source/evt_0022">[evt_0022]</a></div>
+  </li><li data-trace="room-205:other ← evt_0024">
+    <div class="summary">Room 205 · note: Checked in, staying 4 nights through Saturday 30 May. Deposit SGD 100 taken on card. System shows the room in-house until checkout Saturday morning.</div>
+    <div class="tags"><span class="tag">newly resolved</span></div>
+    <div class="sources"><a href="/source/evt_0024">[evt_0024]</a></div>
+  </li><li data-trace="room-230:other ← evt_0025">
+    <div class="summary">Room 230 · note: Late check-in. Booking is prepaid in full and the rate plan waives the deposit, so the usual SGD 100 deposit was NOT taken. Noting it so the morning team does not charge a deposit by mistake.</div>
+    <div class="tags"><span class="tag">new tonight</span></div>
+    <div class="sources"><a href="/source/evt_0025">[evt_0025]</a></div>
+  </li><li data-trace="room-210:other ← night-logs.md#One_late_check-in_around_1am,_gentleman_">
+    <div class="summary">Room 210 · note: Late check-in 01:00, room 210 male guest, deposit taken</div>
+    <div class="tags"><span class="tag">newly resolved</span></div>
+    <div class="sources"><a href="/source/night-logs.md%23One_late_check-in_around_1am%2C_gentleman_">[night-logs.md#One_late_check-in_around_1am,_gentleman_]</a></div>
+  </li></ul>
+    </section>
+<footer style="margin-top:3em;color:#888;font-size:.8em">
+Every line above is grounded in at least one source event. Click a source id to view the raw entry.
+</footer>
+</body></html>"
+`;
