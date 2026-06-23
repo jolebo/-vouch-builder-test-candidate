@@ -1,6 +1,7 @@
 // src/pipeline/normalize.ts
 import type { NormalizedEvent, Topic } from "../types.js";
-import type { StructuredEvent } from "./loadInputs.js";
+import type { StructuredEvent, FreeTextNight } from "./loadInputs.js";
+import type { ParsedItem } from "./parseFreeText.js";
 
 const TOPIC_BY_TYPE: Record<string, Topic> = {
   maintenance: "aircon",          // refined further by description below
@@ -61,4 +62,21 @@ export function shiftDateOf(iso: string): string {
   if (hour >= 23) return tomorrowYmd;
   if (hour >= 7) return tomorrowYmd;
   return todayYmd;
+}
+
+export function normalizeProse(night: FreeTextNight, items: ParsedItem[]): NormalizedEvent[] {
+  // Anchor prose events to 02:00 local on the morning date — a representative
+  // mid-shift time. The classifier only uses shiftDate, never the wall clock.
+  const anchorIso = `${night.nightLabel}T02:00:00+08:00`;
+  return items.map((it, i) => ({
+    id: `nlog_${night.nightLabel}_${String(i + 1).padStart(2, "0")}`,
+    timestamp: anchorIso,
+    shiftDate: night.nightLabel,
+    room: it.room ?? null,
+    topic: it.topic,
+    status: it.status,
+    summary: it.summary,
+    originalText: it.originalText,
+    sourceRef: { kind: "prose", file: night.file, span: it.sourceSpan },
+  }));
 }

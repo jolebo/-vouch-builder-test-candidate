@@ -1,6 +1,6 @@
 // tests/normalize.test.ts
 import { describe, it, expect } from "vitest";
-import { normalizeStructured, shiftDateOf } from "../src/pipeline/normalize.js";
+import { normalizeStructured, shiftDateOf, normalizeProse } from "../src/pipeline/normalize.js";
 
 describe("shiftDateOf", () => {
   it("assigns 23:00–06:59 events to next-morning shift", () => {
@@ -29,6 +29,30 @@ describe("normalizeStructured", () => {
       topic: "aircon",
       status: "unresolved",
       sourceRef: { kind: "structured", eventId: "evt_0002" },
+    });
+  });
+});
+
+describe("normalizeProse", () => {
+  it("wraps parsed items as prose-sourced NormalizedEvents", () => {
+    const out = normalizeProse(
+      { file: "night-logs.md", nightLabel: "2026-05-28", body: "" },
+      [{
+        summary: "Room 208 safe stuck",
+        originalText: "208 房...",
+        room: "208",
+        topic: "safe",
+        status: "unresolved",
+        sourceSpan: "208 房",
+      }],
+    );
+    expect(out).toHaveLength(1);
+    expect(out[0]).toMatchObject({
+      id: "nlog_2026-05-28_01",
+      shiftDate: "2026-05-28",
+      room: "208",
+      topic: "safe",
+      sourceRef: { kind: "prose", file: "night-logs.md", span: "208 房" },
     });
   });
 });
