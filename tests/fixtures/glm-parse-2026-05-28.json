@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "summary": "Late check-in 01:00, room 210 male guest, deposit taken",
+      "originalText": "One late check-in around 1am, gentleman in 210, all fine, deposit taken.",
+      "room": "210",
+      "topic": "other",
+      "status": "resolved",
+      "sourceSpan": "One late check-in around 1am, gentleman in 210"
+    },
+    {
+      "summary": "Room 112 aircon diagnosed: compressor failure, part on order, room remains OOO",
+      "originalText": "Room 112 aircon — maintenance finally came to look at it tonight. Bad news, he says it's the compressor and the part needs to be ordered in, will take a few days. So 112 stays out of order for now. The guest who was originally in there is fine, still in 115.",
+      "room": "112",
+      "topic": "aircon",
+      "status": "unresolved",
+      "sourceSpan": "Room 112 aircon — maintenance finally came to look at it tonight"
+    },
+    {
+      "summary": "2nd-floor corridor leak near 215 worsening; bucket placed; building management notified but not yet fixed",
+      "originalText": "The leak in the 2nd floor corridor (near 215) got worse tonight ... Still not fixed.",
+      "room": "215",
+      "topic": "leak",
+      "status": "unresolved",
+      "sourceSpan": "The leak in the 2nd floor corridor (near 215) got worse"
+    },
+    {
+      "summary": "Room 312 no-show (guaranteed booking): 1-night charge applied per booking terms",
+      "originalText": "312 那个 no-show（昨晚的 guaranteed booking）— 我已经按 booking terms 帮他收了一晚的费用了，这件事 settle 了。",
+      "room": "312",
+      "topic": "no_show",
+      "status": "resolved",
+      "sourceSpan": "312 那个 no-show"
+    },
+    {
+      "summary": "Unidentified upper-floor wifi complaint ~03:00; caller did not return",
+      "originalText": "Someone called down from one of the upper floor rooms around 3am complaining the wifi kept dropping. I couldn't catch which room it was ...",
+      "room": null,
+      "topic": "complaint",
+      "status": "unresolved",
+      "sourceSpan": "Someone called down from one of the upper floor rooms around 3am"
+    },
+    {
+      "summary": "Room 309 deposit still unsettled; guest in late, not chased overnight",
+      "originalText": "309 — the guy with the deposit issue from Tuesday is still not settled ...",
+      "room": "309",
+      "topic": "deposit",
+      "status": "unresolved",
+      "sourceSpan": "309 — the guy with the deposit issue from Tuesday is still not settled"
+    },
+    {
+      "summary": "Room 205 appears abandoned (door ajar, bed unused, no luggage); system still shows Mr Chen in-house",
+      "originalText": "Did my rounds on the 2nd floor and noticed 205 had the door ajar, bed clearly not slept in, no luggage anywhere in the room. The system still shows Mr Chen in 205 as in-house ...",
+      "room": "205",
+      "topic": "occupancy_mismatch",
+      "status": "unresolved",
+      "sourceSpan": "noticed 205 had the door ajar, bed clearly not slept in"
+    },
+    {
+      "summary": "Room 208 in-room safe stuck; guest's passport and cash locked inside; early flight tomorrow — urgent",
+      "originalText": "208 房的客人刚才下来说房间的保险箱打不开了，他的护照和一些现金锁在里面，明天一早要退房赶飞机。",
+      "room": "208",
+      "topic": "safe",
+      "status": "unresolved",
+      "sourceSpan": "208 房的客人刚才下来说房间的保险箱打不开了"
+    }
+  ]
+}
