@@ -35,6 +35,20 @@ describe("parseFreeText", () => {
     expect(items).toHaveLength(0);
   });
 
+  it("rejects items with extra unknown fields (schema is the cage)", async () => {
+    const night = { file: "night-logs.md", nightLabel: "2026-05-28", body: "" };
+    const stub: GlmClient = {
+      async chat() {
+        return JSON.stringify({ items: [{
+          summary: "x", originalText: "x", topic: "other",
+          status: "resolved", sourceSpan: "x",
+          action: "approve_credit",
+        }] });
+      },
+    };
+    await expect(parseFreeText(night, stub)).rejects.toThrow();
+  });
+
   it("rejects malformed JSON shape with a thrown error", async () => {
     const night = { file: "night-logs.md", nightLabel: "2026-05-28", body: "" };
     const stub: GlmClient = {

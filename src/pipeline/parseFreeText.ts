@@ -17,9 +17,9 @@ const ItemSchema = z.object({
   topic: TopicEnum,
   status: z.enum(["resolved", "unresolved", "pending"]),
   sourceSpan: z.string().min(1),
-});
+}).strict();
 
-const ResponseSchema = z.object({ items: z.array(ItemSchema) });
+const ResponseSchema = z.object({ items: z.array(ItemSchema) }).strict();
 
 export type ParsedItem = z.infer<typeof ItemSchema>;
 
